@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Log in to Facebook</title>
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/auth.css" />
+</head>
+<body class="auth-page">
+  <a class="skip-link" href="#main">Skip to login form</a>
+
+  <main class="login-main" id="main">
+    <div class="login-shell">
+      <!-- Hero / brand side -->
+      <section class="login-hero">
+        <div class="brand-mark">
+          <svg width="44" height="44" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+            <rect width="40" height="40" rx="10" fill="#1877F2" />
+            <path d="M24.5 13.5h-2.7c-1.9 0-2.3.9-2.3 2.2v2.3h5l-.7 5h-4.3V30h-5v-6.9H10v-5h4.5v-2.8c0-4.4 2.6-6.8 6.7-6.8 1.9 0 3.6.1 4.1.2v4.8z" fill="#fff" />
+          </svg>
+          <span class="brand-wordmark">facebook</span>
+        </div>
+        <h1>Connect with friends and the world around you on Facebook.</h1>
+      </section>
+
+      <!-- Login card side -->
+      <div class="login-card-col">
+        <div class="login-card">
+          <form action="dashboard.html" method="get" novalidate>
+            <div class="field">
+              <label class="visually-hidden" for="login-id">Email or phone number</label>
+              <input
+                class="input"
+                type="text"
+                id="login-id"
+                name="login-id"
+                placeholder="Email or phone number"
+                autocomplete="username"
+                required
+              />
+            </div>
+            <div class="field">
+              <label class="visually-hidden" for="login-password">Password</label>
+              <input
+                class="input"
+                type="password"
+                id="login-password"
+                name="login-password"
+                placeholder="Password"
+                autocomplete="current-password"
+                required
+              />
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Log In</button>
+            <a class="login-forgot" href="#">Forgotten password?</a>
+
+            <hr class="divider" />
+
+            <div class="login-create-row">
+              <a href="signup.html" class="btn btn-success">Create new account</a>
+            </div>
+          </form>
+        </div>
+
+        <p class="login-create-page-link">
+          <a href="#">Create a Page</a> for a celebrity, brand or business.
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="auth-footer">
+    <p>Facebook Project &mdash; a static front-end practice clone. Not affiliated with Meta Platforms, Inc.</p>
+  </footer>
+
+  <script src="login.js"></script>
+</body>
+</html>
